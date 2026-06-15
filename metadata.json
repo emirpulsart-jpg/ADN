@@ -1,0 +1,6 @@
+{
+  "name": "ADN - Gestion de Fortune",
+  "description": "Multi-Family Office & Conseils fiduciaires et d'investissements à Genève. Simulation et performance patrimoniale d'actifs en francs suisses face à l'inflation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
